@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "inventory_shortcut",
+  "version": "${version}",
+  "name": "Inventory shortcut",
+  "icon": "assets/inventory_shortcut/icon.png",
+  "description": "Adds an always-available item source slot to the Creative inventory.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "fr.inventoryshortcut.client.InventoryShortcutClient"
+    ],
+    "modmenu": [
+      "fr.inventoryshortcut.client.InventoryShortcutModMenu"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "inventory-shortcut.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  }
+}
