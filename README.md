@@ -1,8 +1,8 @@
 # Inventory shortcut
 
-Client-only Fabric mod for Minecraft Java 26.3. In the Creative inventory, a permanent item source appears using the supplied slot texture. Clicking it puts the configured item on the cursor.
+Client-only Fabric mod for Minecraft Java 26.3. In the Creative inventory, a permanent item source appears. Clicking it puts the configured item on the cursor.
 
-When Mod Menu is installed, its config button opens a screen with an item ID field, Enable toggle, and Done button. The settings are stored in `config/inventory-shortcut.properties`. Invalid item IDs revert to the last saved valid ID. Mod Menu is optional; the shortcut works without it and is enabled by default.
+When Mod Menu is installed, there is a config menu. The settings are stored in `config/inventory-shortcut.properties`. Invalid item IDs revert to the last saved valid ID.
 
 ## Development
 
