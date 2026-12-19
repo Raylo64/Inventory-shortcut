@@ -52,6 +52,7 @@ public final class InventoryShortcutClient implements ClientModInitializer {
     }
 
     public static ItemStack getPreviewStack() {
+        if (net.minecraft.client.Minecraft.getInstance().level == null) return ItemStack.EMPTY;
         if (cachedPreviewStack == null || !itemId.equals(cachedStackItemId)) {
             cachedStackItemId = itemId;
             cachedPreviewStack = new ItemStack(getItem());

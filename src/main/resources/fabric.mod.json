@@ -25,5 +25,18 @@
     "fabricloader": ">=0.20.1",
     "minecraft": "~26.4",
     "java": ">=25"
+  },
+  "contributors": [
+    "Raylo6"
+  ],
+  "contact": {
+    "sources": "https://github.com/Raylo64/Inventory-shortcut"
+  },
+  "custom": {
+    "modmenu": {
+      "links": {
+        "GitHub (Source)": "https://github.com/Raylo64/Inventory-shortcut"
+      }
+    }
   }
 }
