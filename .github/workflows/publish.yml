@@ -6,7 +6,7 @@ on:
         description: "Version du mod (ex : 1.0.0)"
         required: true
       game-versions:
-        description: "Version de Minecraft (ex : 1.21.1)"
+        description: "Version de Minecraft (ex : 26.4)"
         required: true
       loaders:
         description: "Loader"
