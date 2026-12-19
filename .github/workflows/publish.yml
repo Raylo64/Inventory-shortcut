@@ -1,6 +1,6 @@
 name: Publier une nouvelle version du mod
 on:
-  workflow_dispatch:   # crée le formulaire
+  workflow_dispatch:
     inputs:
       version:
         description: "Version du mod (ex : 1.0.0)"
@@ -28,15 +28,30 @@ jobs:
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: 25   # à adapter à ta version de Minecraft
+          java-version: 25
       - run: chmod +x gradlew && ./gradlew build
+
+      - name: Trouver le bon fichier
+        id: jar
+        env:
+          VERSION: ${{ inputs.version }}
+        run: |
+          FILE=$(ls build/libs/*"$VERSION"*.jar 2>/dev/null | grep -v -E -- '-(dev|sources|javadoc)' | head -n 1)
+          if [ -z "$FILE" ]; then
+            echo "Aucun .jar contenant la version $VERSION dans build/libs"
+            ls build/libs
+            exit 1
+          fi
+          echo "Fichier choisi : $FILE"
+          echo "file=$FILE" >> "$GITHUB_OUTPUT"
+
       - uses: Kir-Antipov/mc-publish@v3.3
         with:
           modrinth-id: dAIPHkYi
           modrinth-token: ${{ secrets.MODRINTH_TOKEN }}
           curseforge-id: 1879802
           curseforge-token: ${{ secrets.CURSEFORGE_TOKEN }}
-          files: "build/libs/!(*-@(dev|sources|javadoc)).jar"
+          files: ${{ steps.jar.outputs.file }}
           version: ${{ inputs.version }}
           game-versions: ${{ inputs.game-versions }}
           loaders: ${{ inputs.loaders }}
