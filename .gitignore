@@ -1,1 +1,23 @@
-work/gradle/
+# Gradle
+.gradle/
+build/
+
+# Dossier de travail
+work/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+bin/
+
+# Minecraft / Fabric (dev)
+run/
+logs/
+
+# Système
+.DS_Store
+Thumbs.db
