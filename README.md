@@ -16,3 +16,8 @@ Build with `gradlew.bat build` on Windows. The JAR is created in `build/libs/`.
 ## Installation
 
 Copy the JAR into the `mods` folder of a Fabric Minecraft 26.4 instance. The mod is client-only and does not need to be installed on a server.
+
+## Numérotisation des version (SemVer):
+- 1 — changement majeur.
+- 0 — Update vers une nouvelle version de Minecraft.
+- 9 — correction ou petite amélioration.
