@@ -35,8 +35,8 @@ public final class InventoryShortcutConfigScreen extends Screen {
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float delta) {
-        super.extractRenderState(graphics, mouseX, mouseY, delta);
+    public void extractRenderState(GuiGraphicsExtractor graphics) {
+        super.extractRenderState(graphics);
         graphics.centeredText(font, Component.literal("Item ID"), width / 2, height / 2 + 25, 0xFFFFFFFF);
     }
 

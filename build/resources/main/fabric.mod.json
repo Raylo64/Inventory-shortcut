@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "inventory_shortcut",
-  "version": "1.0.9",
+  "version": "1.1.0",
   "name": "Inventory shortcut",
   "icon": "assets/inventory_shortcut/icon.png",
   "description": "Adds an always-available item source slot to the Creative inventory.",
@@ -23,7 +23,7 @@
   ],
   "depends": {
     "fabricloader": ">=0.20.1",
-    "minecraft": "~26.3",
+    "minecraft": "~26.4",
     "java": ">=25"
   }
 }
