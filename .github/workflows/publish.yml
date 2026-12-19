@@ -1,4 +1,4 @@
-name: Publier le mod
+name: Publier une nouvelle version du mod
 on:
   workflow_dispatch:   # crée le formulaire
     inputs:
@@ -34,7 +34,7 @@ jobs:
         with:
           modrinth-id: dAIPHkYi
           modrinth-token: ${{ secrets.MODRINTH_TOKEN }}
-          curseforge-id: T1879802
+          curseforge-id: 1879802
           curseforge-token: ${{ secrets.CURSEFORGE_TOKEN }}
           files: "build/libs/!(*-@(dev|sources|javadoc)).jar"
           version: ${{ inputs.version }}
